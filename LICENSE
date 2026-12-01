@@ -1,0 +1,37 @@
+Proprietary License ÔÇö All rights reserved
+
+Copyright (c) 2026 Financial Agent Accounting Ltd (Company No. 16293411).
+All rights reserved.
+
+This repository and everything in it ÔÇö source code, object code, tests,
+test data, prompts, configuration, documentation, decision logs, design
+files and any other material (together, the "Software") ÔÇö is the
+confidential and proprietary property of Financial Agent Accounting Ltd.
+
+No licence or right is granted to any person, by implication, estoppel or
+otherwise, except under a separate written agreement signed by
+Financial Agent Accounting Ltd.
+
+Without such a written agreement you may not, in whole or in part:
+  - copy, reproduce, publish, distribute, sublicense, sell or disclose
+    the Software;
+  - fork, mirror or upload the Software to any other repository,
+    service or storage;
+  - modify, translate or create derivative works of the Software;
+  - decompile, disassemble or reverse engineer the Software, except to
+    the extent that applicable law expressly permits this despite this
+    restriction;
+  - use the Software, or any output derived from it, to train, fine-tune
+    or evaluate any machine-learning or AI model.
+
+Access granted to an employee, contractor or service provider is limited
+to the purpose of performing work for Financial Agent Accounting Ltd and
+ends when that work ends. Any copy held must then be deleted.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL FINANCIAL AGENT ACCOUNTING LTD BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE
+SOFTWARE OR ITS USE.
+
+Enquiries: Financial Agent Accounting Ltd, by the contact details on the
+company's official website.
